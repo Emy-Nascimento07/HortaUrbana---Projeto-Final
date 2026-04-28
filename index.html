@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VerdeCidade</title>
+  </head>
+  <body>
+    <section class="boas-vindas" id="boas-vindas">
+      <h1>Bem vindo(a) ao HortaUrbana!</h1>
+
+      <section class="formulario">
+        <div class="input">
+          <input type="text" id="inputUsuario" placeholder="Usuário" />
+        </div>
+        <div class="input">
+          <input type="password" id="inputSenha" placeholder="Senha" />
+        </div>
+        <button type="submit" id="btn-entrar">Entrar</button>
+      </section>
+    </section>
+
+    <section id="painel-controle" class="painel-controle" style="display: none">
+      <header class="header-nav">
+        <img src="logo.png" alt="LOGO" />
+        <nav><button id="btn-painel">Painel de controle</button></nav>
+        <nav><button id="btn-novoplantio">Novo Plantio</button></nav>
+        <nav><button id="btn-mapahortas">Mapa de Hortas</button></nav>
+      </header>
+      <h1>Painel de Controle</h1>
+
+      <div id="lista-plantas" class="grid-cards"></div>
+    </section>
+
+    <section id="novo-plantio" class="novo-plantio" style="display: none">
+      <header class="header-nav">
+        <img src="logo.png" alt="LOGO" />
+        <nav><button id="btn-painel">Painel de controle</button></nav>
+        <nav><button id="btn-novoplantio">Novo Plantio</button></nav>
+        <nav><button id="btn-mapahortas">Mapa de Hortas</button></nav>
+      </header>
+      <section class="formulario">
+        <div class="input">
+          <label>Nome da Horta</label>
+          <input
+            type="text"
+            id="inputNomeHorta"
+            placeholder="Ex: Horta do João"
+          />
+          <div class="input">
+            <label>Planta cultivada</label>
+            <input
+              type="text"
+              id="opcoes"
+              list="plantaCultivada"
+              placeholder="Digite ou selecione uma das opções..."
+            />
+            <datalist id="plantaCultivada">
+              <option value="alface">Alface</option>
+              <option value="tomate">Tomate</option>
+              <option value="cenoura">Cenoura</option>
+              <option value="salsa">Salsa</option>
+              <option value="cebolinha">Cebolinja</option>
+              <option value="couve">Couva</option>
+              <option value="beterraba">Beterraba</option>
+            </datalist>
+          </div>
+        </div>
+        <div class="input">
+          <label>Data de plantio</label>
+          <input type="date" id="inputData" />
+        </div>
+        <div class="input">
+          <label>Localização</label>
+          <input
+            type="local"
+            id="inputLocalizacao"
+            placeholder="Ex: Rua Azul, 900 - Bairro Amor"
+          />
+        </div>
+
+        <button id="btn-cadastroPlantio" onclick="cadastrar()">
+          Cadastrar
+        </button>
+      </section>
+    </section>
+    <section id="mapa-hortas" class="mapa-hortas" style="display: none">
+      <header class="header-nav">
+        <img src="logo.png" alt="LOGO" />
+        <nav><button id="btn-painel">Painel de controle</button></nav>
+        <nav><button id="btn-novoplantio">Novo Plantio</button></nav>
+        <nav><button id="btn-mapahortas">Mapa de Hortas</button></nav>
+      </header>
+    </section>
+  </body>
+</html>
