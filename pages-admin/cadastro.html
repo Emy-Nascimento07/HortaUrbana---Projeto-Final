@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="../style.css">
+
+    <title>HORTA URBANA</title>
+  </head>
+  <body>
+    <div class="cadastro">
+      <header class="header-geral">
+        <img src="/docs/images/logo.png" alt="LOGO" />
+        <nav class="menu">
+          <a href="/pages-admin/painelcontrole.html">Painel de controle</a>
+          <a href="/pages-admin/cadastro.html">Novo Plantio</a>
+          <a href="/pages-admin/mapahortas.html">Mapa de Hortas</a>
+          <a href="#" onclick="sair()">Sair</a>
+        </nav>
+      </header>
+      <section class="formulario">
+        <div class="input">
+          <label>Nome da Horta</label>
+          <input
+            type="text"
+            id="inputNomeHorta"
+            placeholder="Ex: Horta do João"
+          />
+          <div class="input">
+            <label>Planta cultivada</label>
+            <input
+              type="text"
+              id="opcoes"
+              list="plantaCultivada"
+              placeholder="Digite ou selecione uma das opções..."
+            />
+            <datalist id="plantaCultivada">
+              <option value="Alface">Alface</option>
+              <option value="Tomate">Tomate</option>
+              <option value="Cenoura">Cenoura</option>
+              <option value="Salsa">Salsa</option>
+              <option value="Cebolinha">Cebolinha</option>
+              <option value="Couve">Couve</option>
+              <option value="Beterraba">Beterraba</option>
+            </datalist>
+          </div>
+        </div>
+        <div class="input">
+          <label>Data de plantio</label>
+          <input type="date" id="inputData" />
+        </div>
+        <div class="input">
+          <label>Área do canteiro (m²)</label>
+          <input type="number" id="inputArea" placeholder="Ex: 10.5" />
+        </div>
+        <div class="input">
+          <label>Localização</label>
+          <input
+            type="text"
+            id="inputLocalizacao"
+            placeholder="Ex: Rua Azul, 900 - Bairro Amor"
+          />
+        </div>
+
+        <button id="btn-cadastroPlantio" onclick="cadastrarCanteiro()">
+          Cadastrar
+        </button>
+      </section>
+    </div>
+    <script src="../script.js"></script>
+  </body>
+</html>
