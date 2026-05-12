@@ -65,6 +65,40 @@ function cadastrarCanteiro() {
     window.location.href = '/pages-admin/painelcontrole.html';
 }
 
+function cadastrarCanteiroVoluntario() {
+    const nomeHorta = document.getElementById('inputNomeHorta').value;
+    const plantaCultivada = document.getElementById('opcoes').value;
+    const dataPlantio = document.getElementById('inputData').value;
+    const areaPlantio = document.getElementById('inputArea').value;
+    const localizacao = document.getElementById('inputLocalizacao').value;
+    const tempoColheita = retornarTempoColheita(plantaCultivada);
+
+    if (!nomeHorta || !dataPlantio) {
+        return alert('Por favor, preencha os campos obrigatórios (Nome da Horta e Data de Plantio).');
+    }
+
+    const novo = {
+        id: Date.now(),
+        nomeHorta,
+        plantaCultivada,
+        dataPlantio,
+        areaPlantio,
+        localizacao,
+        tempoColheita
+    };
+
+    let canteiros = JSON.parse(localStorage.getItem('canteiros')) || [];
+    canteiros.push(novo);
+
+    localStorage.setItem('canteiros', JSON.stringify(canteiros));
+
+    alert('Canteiro salvo!');
+
+    console.log('Canteiro cadastrado:', novo);
+
+    window.location.href = '/pages-voluntario/minhahorta-voluntario.html';
+}
+
 function renderizarCanteiros() {
     const container = document.getElementById('lista-canteiros');
     if (!container) return;

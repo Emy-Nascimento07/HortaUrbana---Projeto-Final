@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../style.css" />
     <title>HORTA URBANA</title>
   </head>
   <body>
@@ -12,8 +12,13 @@
         <img src="/docs/images/logo.png" alt="LOGO" />
 
         <nav class="menu">
+          <a href="/pages-voluntario/minhahorta-voluntario.html"
+            >Minhas Hortas</a
+          >
           <a href="/pages-voluntario/cadastro-voluntario.html">Novo Plantio</a>
-          <a href="/pages-voluntario/mapahortas-voluntario.html">Mapa de Hortas</a>
+          <a href="/pages-voluntario/mapahortas-voluntario.html"
+            >Mapa de Hortas</a
+          >
           <a href="#" onclick="sair()">Sair</a>
         </nav>
       </header>
@@ -61,7 +66,10 @@
           />
         </div>
 
-        <button id="btn-cadastroPlantio" onclick="cadastrarCanteiro()">
+        <button
+          id="btn-cadastroPlantio"
+          onclick="cadastrarCanteiroVoluntario()"
+        >
           Cadastrar
         </button>
       </section>
